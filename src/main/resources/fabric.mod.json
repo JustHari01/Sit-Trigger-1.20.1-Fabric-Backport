@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "mr_sit_datapack",
+  "version": "1.0.0+1.20.1-unofficial.1",
+  "name": "Sit Trigger (UNOFFICIAL)",
+  "authors": [
+    "LordGacie",
+    "JustHari01"
+  ],
+  "environment": "*",
+  "license": "MIT",
+  "entrypoints": {
+    "main": [
+      "dev.justhari.sit.Sit"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*"
+  },
+  "contact": {
+    "sources": "https://github.com/JustHari01/Sit-Trigger-1.20.1-Fabric-Backport"
+  },
+  "icon": "icon.png"
+}
